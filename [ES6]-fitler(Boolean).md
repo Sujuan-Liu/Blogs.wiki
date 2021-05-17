@@ -1,0 +1,1 @@
+arr.filter(Boolean); will make it go through and remove all the items in the array that false.
